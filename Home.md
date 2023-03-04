@@ -2,7 +2,10 @@
 
 - This wiki would be for key bindings for Vitunix OS, will update info here till we get the website live.
 
-### Basic key bindings
+## Basic key bindings
+#### Note
+
+Super key is also called as Windows key, Meta key, Mod key.
 
 |Task|Key|
 |--|--|
@@ -19,6 +22,4 @@
 |Move window| Super + Mouse Left key|
 |Resize window| Super + Mouse right key|
 
-#### Note
 
-Super key is also called as Windows key, Meta key, Mod key.
