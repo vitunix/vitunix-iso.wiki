@@ -1,6 +1,10 @@
 ## Welcome to the vitunix-iso wiki!
 
 - This wiki would be for key bindings for Vitunix OS, will update info here till we get the website live.
+ 
+## Login
+Username : `liveuser`
+Password : `liveuser`
 
 ## Basic key bindings
 #### Note
